@@ -1,5 +1,3 @@
-# XrmSubstituter
-
 Code implement the `XRM Tokens`.
 
 Check all code!
