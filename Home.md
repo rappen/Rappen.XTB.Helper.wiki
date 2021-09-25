@@ -31,7 +31,7 @@ Check out repo [Rappen.XTB.Helper.Tester](https://github.com/rappen/Rappen.XTB.H
 &nbsp;
 
 # Controls
-
+Read all info: https://github.com/rappen/Rappen.XTB.Helper/wiki/Controls
 
 &nbsp;
 
