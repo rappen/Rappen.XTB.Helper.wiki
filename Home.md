@@ -21,10 +21,7 @@ Read all info: https://github.com/rappen/Rappen.XTB.Helper/wiki/Controls
 ---
 &nbsp;
 # XrmSubstituter
-This is an extension to the [`Entity`🔗](https://docs.microsoft.com/en-us/dotnet/api/microsoft.xrm.sdk.entity?WT.mc_id=BA-MVP-5002475) class used to replace "XRM Tokens" in a text with dynamic data from a Dataverse record.
-
-Read more at https://jonasr.app/xrm-tokens
-
+Read all links and info: https://github.com/rappen/Rappen.XTB.Helper/wiki/XrmSubstituter
 &nbsp;
 
 ---
