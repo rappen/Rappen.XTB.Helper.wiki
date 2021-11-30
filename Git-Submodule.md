@@ -12,7 +12,7 @@ Sometimes, the submodules are not of right version of no files local, try this f
 &nbsp;
 ## Updating your project with latest
 1. Open a terminal at the root of the helper submodule. This is probably<br/>`[your project folder]\Rappen.XTB.Helpers`.
-2. Type:<br/>`git pull`
+2. Type:<br/>`git pull`<br/>or<br/>`git pull https://github.com/rappen/Rappen.XTB.Helper main`
 
 Yes, there may be slightly breaking changes, but that's life on the cutting edge.
 
