@@ -123,6 +123,7 @@ Just like a `FileOpenDialog` or `ColorDialog`, but lets the user select an entit
   * OK: Record(s) selected
   * Cancel: Nothing selected
   * Abort: Remove value
+* **SetDefaultView** Set the entity logical name and the Guid of the view to be default.
 
 ---
 &nbsp;
