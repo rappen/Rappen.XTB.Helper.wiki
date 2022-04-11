@@ -1,4 +1,4 @@
-# 2021-09-26 - Separate into two projects
+## 2021-09-26 - Separate into two projects
 
 Previously everything was in one shared project: `Rappen.XTB.Helpers`.
 
