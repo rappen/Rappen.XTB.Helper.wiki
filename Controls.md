@@ -117,13 +117,13 @@ Just like a `FileOpenDialog` or `ColorDialog`, but lets the user select an entit
 * **ShowFriendlyNames** Set false to display records with raw values (Guids, OptionSetValues etc)
 * **IncludePersonalViews** Set true to make any personal views available to select from
 * **ShowRemoveButton** Set true to show the "Remove Value" button in the dialog
+* **SetDefaultView** Set the entity logical name and the Guid of the view to be default.
 * **Title** of the dialog window
 ### Methods
 * **ShowDialog** Call this method to open the dialog. Returns [`DialogResult`🔗](https://docs.microsoft.com/en-us/dotnet/api/system.windows.forms.dialogresult?WT.mc_id=BA-MVP-5002475)
   * OK: Record(s) selected
   * Cancel: Nothing selected
   * Abort: Remove value
-* **SetDefaultView** Set the entity logical name and the Guid of the view to be default.
 
 ---
 &nbsp;
