@@ -18,3 +18,6 @@ Yes, there may be slightly breaking changes, but that's life on the cutting edge
 
 Majorly breaking changes will be announced in [**this readme**](Major-Changes).
 
+&nbsp;
+## Remove
+If you ever want to remove the submodule - read [this gits](https://gist.github.com/myusuf3/7f645819ded92bda6677) or this on [StackOverflow](https://stackoverflow.com/questions/1260748/how-do-i-remove-a-submodule/36593218#36593218).
