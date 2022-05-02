@@ -86,6 +86,10 @@ To get the more classic behavior of lookups with a readonly textbox and a button
 | `DisplayFormat` | set to any [`XRM Token`🔗](https://jonasr.app/xrm-tokens/) to define how each record is presented. Leave blank to display the primary name of the lookup records (just like OOB behavior in the platform).
 | `DataSource` | set to a collection of [`Entity`🔗](https://docs.microsoft.com/en-us/dotnet/api/microsoft.xrm.sdk.entity?WT.mc_id=BA-MVP-5002475) or an [`EntityCollection`🔗](https://docs.microsoft.com/en-us/dotnet/api/microsoft.xrm.sdk.entitycollection?WT.mc_id=BA-MVP-5002475) instance to populate with any records., overriding `RecordHost` and `Column`.
 | `Service` | This is an [`IOrganizationService`🔗](https://docs.microsoft.com/en-us/dotnet/api/microsoft.xrm.sdk.iorganizationservice?WT.mc_id=BA-MVP-5002475) connected to the Dataverse backend. Must be set when control is unbound and setting `DataSource`.
+
+|Method|Descriptions|
+|---|---|
+| `SetSelected` | Select the record by the Guid.
  
 ---
 &nbsp;
