@@ -81,6 +81,7 @@ To get the more classic behavior of lookups with a readonly textbox and a button
 | `Column` | the `logicalname` of the column on the `RecordHost` `Record` to bind the control to. When `Record` of the `RecordHost` and the `Column` is set, the control will automatically load records of the target type of the lookup column.
 | `OnlyActiveRecords` | true to filter loaded records by `statecode eq 0`. Caution when binding to lookups targeting tables with uncommon or not existing statecodes, this will explode 💥 if failing.
 | `Filter` | additional [`FilterExpression`🔗](https://docs.microsoft.com/en-us/dotnet/api/microsoft.xrm.sdk.query.filterexpression?WT.mc_id=BA-MVP-5002475) to add to the query when loading records based on bound `RecordHost` and `Column`.
+| `AddNullRecord` | set true to add a null-option in the combobox, to be possible to 'unselect' this record.
 | `Sorted` | true to sort lookup records alphabetically according to current `DisplayFormat`.
 | `DisplayFormat` | set to any [`XRM Token`🔗](https://jonasr.app/xrm-tokens/) to define how each record is presented. Leave blank to display the primary name of the lookup records (just like OOB behavior in the platform).
 | `DataSource` | set to a collection of [`Entity`🔗](https://docs.microsoft.com/en-us/dotnet/api/microsoft.xrm.sdk.entity?WT.mc_id=BA-MVP-5002475) or an [`EntityCollection`🔗](https://docs.microsoft.com/en-us/dotnet/api/microsoft.xrm.sdk.entitycollection?WT.mc_id=BA-MVP-5002475) instance to populate with any records., overriding `RecordHost` and `Column`.
