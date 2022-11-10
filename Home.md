@@ -20,7 +20,7 @@ serializations etc.
 
 This is a C# Shared Project with one goal being to replace "XRM Tokens" text into the actual data.
 
-It has recently added the [Power Fx formulas](https://learn.microsoft.com/en-us/power-platform/power-fx/formula-reference?WT.mc_id=BA-MVP-5002475), into, mixed with, together with, the [XRM Tokens](XRMTokens). Read more [in my docs to see what you can do](https://jonasr.app/xrm-tokens/#powerfx)!
+It has recently added the [Power Fx formulas](https://learn.microsoft.com/en-us/power-platform/power-fx/formula-reference?WT.mc_id=BA-MVP-5002475), into, mixed with, together with, the [XRM Tokens](XRM-Tokens). Read more [in my docs to see what you can do](https://jonasr.app/xrm-tokens/#powerfx)!
 
 With Power Fx it needs a bit more assemblies (read about which in [XRM Tokens](XRM-Tokens)) and that is why it is now in a new shared project.
 
@@ -54,7 +54,7 @@ Read all about [Controls](Controls).
 &nbsp;
 
 # XRM Tokens
-Read all links and info about [XRM Tokens](XRMTokens) (renamed from XrmSubstituter on 2022-11-10).
+Read all links and info about [XRM Tokens](XRM-Tokens) (renamed from XrmSubstituter on 2022-11-10).
 
 ---
 &nbsp;
