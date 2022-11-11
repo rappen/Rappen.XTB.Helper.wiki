@@ -1,4 +1,10 @@
+
+*Why **"XTB"**? 
+This started from what I needed for the XrmToolBox tools, but it has been growing into separate features, see below!*
+
+
 # Rappen's Shared Projects
+
 
 ## Rappen.XRM.Helper
 
