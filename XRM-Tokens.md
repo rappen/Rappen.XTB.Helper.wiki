@@ -52,10 +52,10 @@ XrmToolBox does not include **Power Fx** assemblies (*not yet at least, currentl
  Could be added to the NuGet Specification file:
  ```xml
 <files>
-   <file src="MyTool\bin\Release\My.Tool.dll" target="lib\net452\Plugins" />
-   <file src="MyTool\bin\Release\Microsoft.PowerFx.*.dll" target="lib\net471\Plugins\My.Tool" />
-   <file src="MyTool\bin\Release\en-US\*.dll" target="lib\net471\Plugins\My.Tool\en-US" />
-   <file src="MyTool\bin\Release\System.Collections.Immutable.dll" target="lib\net471\Plugins\My.Tool" />
+   <file src="MyTool\bin\Release\My.Tool.dll" target="lib\net472\Plugins" />
+   <file src="MyTool\bin\Release\Microsoft.PowerFx.*.dll" target="lib\net472\Plugins\My.Tool" />
+   <file src="MyTool\bin\Release\en-US\*.dll" target="lib\net472\Plugins\My.Tool\en-US" />
+   <file src="MyTool\bin\Release\System.Collections.Immutable.dll" target="lib\net472\Plugins\My.Tool" />
 </files>
 ```
 
