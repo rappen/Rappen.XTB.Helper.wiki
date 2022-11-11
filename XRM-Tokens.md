@@ -37,7 +37,7 @@ These NuGet packages are needed in the project that are using these shared proje
 | Microsoft.PowerFx.Interpreter.dll |          0.2.3.0 | [0.2.3-preview 🔗](https://www.nuget.org/packages/Microsoft.PowerFx.Interpreter/0.2.3-preview)
 | Microsoft.PowerFx.Transport.Attributes.dll | 0.2.3.0 | [0.2.3-preview 🔗](https://www.nuget.org/packages/Microsoft.PowerFx.Transport.Attributes/0.2.3-preview)
 | System.Runtime.CompilerServices.Unsafe.dll | 4.6.28619.1 | [4.5.3 🔗](https://www.nuget.org/packages/System.Runtime.CompilerServices.Unsafe/4.5.3)
-| System.Collections.Immutable.dll           | 5.0.20.51904 | [5.0.0 🔗](https://www.nuget.org/packages/Microsoft.PowerFx.Core/0.2.3-preview)
+| System.Collections.Immutable.dll           | 5.0.20.51904 | [5.0.0 🔗](https://www.nuget.org/packages/System.Collections.Immutable/5.0.0)
 
 ## Use it in XrmToolBox
 
