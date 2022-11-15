@@ -28,6 +28,8 @@ Name is Rapp Solutions AB from Täby born in 1971, owned by Jonas with id b0178a
 
 Use the repo as submodules, [read here](Git-Submodules).
 
+Note: this shared project `Rappen.XRM.Tokens` requires share project `Rappen.XRB.Helpers`.
+
 These NuGet packages are needed in the project that are using these shared projects, currently (*2022-11-10*) with these versions:
 
 
